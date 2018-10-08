@@ -2,7 +2,8 @@ Welcome to the Airquq wiki!
 
 [Live Link]()
 
-- [MVP List](mvp-list.md)
-- [Database Schema](schema.md)
-- [Sample State](sample-state.md)
-- [Backend & frontend Routes and Components](routes.md)
+- [MVP List](wiki/MVP-List)
+- [Database Schema](Database-Schema.md)
+- [Sample State](Sample-State.md)
+- [Backend Routes](Backend-Routes.md)
+- [Frontend Routes and Components](Frontend-Routes-and-Components)
