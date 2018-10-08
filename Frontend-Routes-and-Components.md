@@ -22,11 +22,11 @@
   - `ListingIndex`
     - `ListingIndexItem`
   - `ListingShow`
-    - `CreateBookingForm`
+    - `BookingForm`(create)
     - `ReviewForm`
     - `ReviewIndex`
       - `ReviewIndexItem`
 - Bookings
   - `BookingIndex`
     - `BookingIndexItem`
-      - `EditBookingForm`
+      - `BookingForm`(edit)
