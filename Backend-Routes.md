@@ -20,5 +20,5 @@
 - `POST /api/bookings` - book a listing
 
 ### `Reviews`
-- `GET /api/listings/reviews` - returns relavant reviews (filtered by listing)
-- `POST /api/listings/reviews` - write reviews for a listing
+- `GET /api/listings/:id/reviews` - returns relavant reviews (filtered by listing)
+- `POST /api/listings/:id/reviews` - write reviews for a listing
