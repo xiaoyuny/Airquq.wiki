@@ -23,14 +23,26 @@ column name       | data type | details
 `host_id`         | integer   | not null, foreign key, indexed
 `description`     | text      | not null
 `price`           | float     | not null
+`room_num`        | integer   | not null
 `bed_num`         | integer   | not null
+`bath_num`        | integer   | not null
+`air_conditioning`| boolean   | not null
+`heating`         | boolean   | not null
+`essentials`      | boolean   | not null
+`wifi`            | boolean   | not null
+`tv`              | boolean   | not null
+`washer`          | boolean   | not null
+`kitchen`         | boolean   | not null
+`free_parking`    | boolean   | not null
+`hair_dryer`      | boolean   | not null
+`shampoo`         | boolean   | not null
 `address`         | string    | not null
 `city`            | string    | not null
 `state`           | string    | not null
 `country`         | string    | not null
 `zipcode`         | string    | 
-`lat`             | float     | 
-`lng`             | float     | 
+`lat`             | float     | not null
+`lng`             | float     | not null
 `timestamps`      | datetime  | not null
 
 - `host_id` references `users`
@@ -66,7 +78,7 @@ column name       | data type | details
 `communication`   | integer   | 
 `check_in`        | integer   | 
 `cleanliness`     | integer   | 
-`value`           | float     | 
+`value`           | integer   | 
 `timestamps`      | datetime  | not null
 
 - `author_id` references `users`
