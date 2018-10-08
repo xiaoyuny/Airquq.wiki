@@ -4,17 +4,17 @@
     users: {
       1: {
         id: 1,
-        username: 'kit001',
+        username: 'user001',
         firstName: 'Alice',
         lastName: 'Yang',
-        email: 'kit001@gmail.com'        
+        email: 'user001@gmail.com'        
       },
       2: {
         id: 2,
-        username: 'kit002',
+        username: 'user002',
         firstName: 'Rika',
         lastName: 'Sun',
-        email: 'kit002@gmail.com'    
+        email: 'user002@gmail.com'    
       }
     },
     listings: {
@@ -31,9 +31,8 @@
         zipcode: '70000',
         lat: 48.8380,
         lng: 123.2877,
-        hostId: 2
-        bookingIds: [1, 25, 33],
-        reviewIds:[1, 9, 23]
+        hostId: 2,
+        img_url: "pic1.jpg"
       }
     },
     bookings: {
