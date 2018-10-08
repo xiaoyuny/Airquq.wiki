@@ -34,7 +34,7 @@ column name       | data type | details
 `timestamps`      | datetime  | not null
 
 - `host_id` references `users`
-- index on `host_id`
+- index on `host_id`, `city`, `country`
 
 ## `bookings`
 
@@ -52,7 +52,7 @@ column name       | data type | details
 - index on `listing_id` & `guest_id`
 
 
-## `Reviews`
+## `reviews`
 
 column name       | data type | details
 ------------------|-----------|-----------------------
@@ -73,7 +73,7 @@ column name       | data type | details
 - `listing_id` references `listings`
 - index on `author_id` & `listing_id`
 
-## `Messages`
+## `messages`
 
 column name       | data type | details
 ------------------|-----------|-----------------------
