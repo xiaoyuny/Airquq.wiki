@@ -32,6 +32,8 @@
         lat: 48.8380,
         lng: 123.2877,
         host_id: 2
+        bookingIds: [1, 25, 33],
+        reviewIds:[1, 9, 23]
       }
     },
     bookings: {
@@ -39,8 +41,8 @@
         id: 1,
         listing_id: 1,
         guest_id: 1,
-        start_date: 2018-08-02,
-        end_date: 2018-08-04,
+        checkin_date: 2018-08-02,
+        checkout_date: 2018-08-04,
       }
     },
     reviews: {
