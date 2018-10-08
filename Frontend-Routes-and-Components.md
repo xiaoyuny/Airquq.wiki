@@ -5,6 +5,7 @@
 - `/listings` - Listings index page
 - `/listings/:litingId` - Listings show page
 - `/bookings/` - Bookings index page for a specific user
+- `/bookings/:id` - Booking show page
 
 ## Components
 
@@ -22,7 +23,8 @@
   - `ListingIndex`
     - `ListingIndexItem`
   - `ListingShow`
-    - `BookingForm`
+    - `CreateBookingForm`
+    - `EditBookingForm`
     - `ReviewForm`
     - `ReviewIndex`
       - `ReviewIndexItem`
