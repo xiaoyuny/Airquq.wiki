@@ -23,10 +23,10 @@
     - `ListingIndexItem`
   - `ListingShow`
     - `CreateBookingForm`
-    - `EditBookingForm`
     - `ReviewForm`
     - `ReviewIndex`
       - `ReviewIndexItem`
 - Bookings
   - `BookingIndex`
     - `BookingIndexItem`
+    - `EditBookingForm`
