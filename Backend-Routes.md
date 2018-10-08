@@ -1,5 +1,3 @@
-# Backend
-
 ## HTML
 
 - `Get/ StaticPagesController#root`
