@@ -5,7 +5,7 @@
 ## API Endpoints
 ### `users`
 - `POST /api/users` - sign up
-- `GET /api/user/:id` - returns the user information for user booking history feature
+- `GET /api/users/:id` - returns the user information for user booking history feature
 
 ### `session`
 - `POST /api/session` - log in
@@ -13,11 +13,13 @@
 
 ### `listings`
 - `GET /api/listings` - returns relavant listings
-- `GET /api/listing/:id` - returns listing
+- `GET /api/listings/:id` - returns listing
 
 ### `bookings`
 - `GET /api/bookings` - returns relavant bookings (filtered by user)
 - `POST /api/bookings` - book a listing
+- `PATCH /api/bookings/:id` - edit a booking
+- `DELETE /api/bookings/:id` - cancel a booking
 
 ### `Reviews`
 - `GET /api/listings/:id/reviews` - returns relavant reviews (filtered by listing)
