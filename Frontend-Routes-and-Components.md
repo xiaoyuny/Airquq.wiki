@@ -30,7 +30,3 @@
   - `BookingIndex`
     - `BookingIndexItem`
       - `BookingForm`(edit)
-
-* aaaaa
-    * sadfdasfa
-    * asdfadsfdsa
