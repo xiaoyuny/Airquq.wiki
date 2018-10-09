@@ -22,5 +22,5 @@
 - `DELETE /api/bookings/:id` - cancel a booking
 
 ### `Reviews`
-- `GET /api/listings/:id/reviews` - returns relavant reviews (filtered by listing)
-- `POST /api/listings/:id/reviews` - write reviews for a listing
+- `GET /api/reviews` - returns relavant reviews (filtered by listing or user)
+- `POST /api/reviews` - write reviews for a listing
