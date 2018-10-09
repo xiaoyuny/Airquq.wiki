@@ -29,4 +29,4 @@
 - Bookings
   - `BookingIndex`
     - `BookingIndexItem`
-             - `BookingForm`(edit)
+        - `BookingForm`(edit)
