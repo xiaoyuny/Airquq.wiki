@@ -71,7 +71,6 @@ column name       | data type | details
 `id`              | integer   | not null, primary key
 `author_id`       | integer   | not null, foreign key, indexed
 `listing_id`      | integer   | not null, foreign key, indexed
-`title`           | string    | not null
 `body`            | text      | not null
 `accuracy`        | integer   | 
 `location`        | integer   | 
