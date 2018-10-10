@@ -26,15 +26,15 @@
         bedNum: 1,
         roomNum: 1,
         bathNum: 1,
-        air_conditioning: true, 
+        airConditioning: true, 
         heating: true,
         essentials: true,
         wifi: true,
         tv: true,
         washer: false,
         kitchen: false,
-        free_parking: true,
-        hair_dryer: true,
+        freeParking: true,
+        hairDryer: true,
         shampoo: false,
         address: '1 cob ln',
         city: 'Mayne Island',
@@ -44,7 +44,7 @@
         lat: 48.8380,
         lng: 123.2877,
         hostId: 2,
-        img_url: "pic1.jpg"
+        imgUrl: "pic1.jpg"
       }
     },
     bookings: {
