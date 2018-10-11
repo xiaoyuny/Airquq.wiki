@@ -17,7 +17,7 @@
 
 ### `bookings`
 - `GET /api/bookings` - returns relavant bookings (filtered by user)
-- `POST /api/bookings` - book a listing
+- `POST /api/listings/:listing_id/bookings` - book a listing
 - `PATCH /api/bookings/:id` - edit a booking
 - `DELETE /api/bookings/:id` - cancel a booking
 
