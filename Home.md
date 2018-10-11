@@ -1,6 +1,6 @@
 Welcome to the Airquq wiki!
 
-[Live Link]()
+[Live Link](https://airquq.herokuapp.com/)
 
 - [MVP List](wiki/MVP-List)
 - [Database Schema](Database-Schema)
