@@ -56,6 +56,7 @@ column name       | data type | details
 `guest_id`        | integer   | not null, foreign key, indexed
 `checkin_date`    | date      | not null
 `checkout_date`   | date      | not null
+`guest_num`       | integer   | not null
 `timestamps`      | datetime  | not null
 
 - `listing_id` references `listings`
