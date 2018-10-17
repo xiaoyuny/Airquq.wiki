@@ -80,7 +80,8 @@
     }
   },
   ui: {
-    loading: true/false
+    modal: {"login"},
+    filters: {"bounds"}
   },
   errors: {
     login: ["Incorrect username/password combination"],
