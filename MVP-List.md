@@ -20,5 +20,3 @@
 
 **7. Reviews** (2 days)
 - Users can see reviews for listings
-- Logged in users can write reviews for listings they booked before
-- Logged in users can edit their reviews
