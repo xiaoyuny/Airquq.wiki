@@ -12,8 +12,9 @@
 
 **5. Bookings** (2 days)
 - Logged in users can book listings
+- Logged in users can cancel bookings
 
-**6. Listings search(by location & availability) & Google Maps on search** (1 day)
+**6. Listings search(by location & price) & Google Maps on search** (1 day)
 
 - All users can search for listings
 - All users can view listings' location on Google Map
