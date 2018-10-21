@@ -5,6 +5,7 @@
 - `/listings` - Listings index page
 - `/listings/:litingId` - Listings show page
 - `/bookings/` - Bookings index page for a specific user
+- `/search/` - Search map/ search results index page
 
 ## Components
 
